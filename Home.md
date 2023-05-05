@@ -3,4 +3,4 @@ Welcome to the Hardware_Implementation wiki!
 Created by Claire Hopfensperger
 <br>
 # Directory
-### <a href="https://github.com/clairehopfensperger/Tic_Tac_Toe/wiki/A.-Problem-Description">A. Problem Description</a>
+### <a href="https://github.com/clairehopfensperger/Hardware_Implementation/wiki/A.-Project-Description">A. Project Description</a>
